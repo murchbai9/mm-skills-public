@@ -1,0 +1,9 @@
+# mm-research and mm-longread share a Python 3.12 environment.
+agent-reach @ https://github.com/Panniantong/Agent-Reach/archive/3bf3f00078d32d023b3ee150906e7cd006312e8a.zip
+bilibili-cli==0.6.2
+yt-dlp[default]==2026.8.19
+beautifulsoup4==4.15.0
+lxml==6.2.1
+PyYAML==6.0.5
+defusedxml==0.7.1
+pypdf==7.4.0
