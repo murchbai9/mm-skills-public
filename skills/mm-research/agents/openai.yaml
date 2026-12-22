@@ -1,0 +1,4 @@
+interface:
+  display_name: "市场调研"
+  short_description: "检索行业资料，核对信息来源，整理用户反馈和访谈问题"
+  default_prompt: "用 $mm-research 调研这个市场问题，列出一手来源、反例和需要追问的细节。"
