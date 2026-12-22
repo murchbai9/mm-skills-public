@@ -1,0 +1,4 @@
+interface:
+  display_name: "音视频转写"
+  short_description: "本地转写中文音视频，生成逐字稿、时间码和 SRT 字幕"
+  default_prompt: "用 $mm-transcribe 转写这段音视频，保留中文原话并生成时间码和 SRT 字幕。"
