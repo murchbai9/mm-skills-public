@@ -1,0 +1,10 @@
+#!/bin/zsh
+set -eu
+umask 077
+root="${MM_TRANSCRIBE_HOME:-$HOME/.codex/mm-transcribe-runtime}"
+export PATH="$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+if [[ ! -x "$root/.venv/bin/python" || ! -f "$root/transcribe.py" || ! -f "$root/speech.py" || ! -f "$root/xhs_audio.py" ]]; then
+    print -u2 '找不到 MM 转写环境。若项目已移动，请将 MM_TRANSCRIBE_HOME 指向可信的转写引擎目录。'
+    exit 2
+fi
+exec "$root/.venv/bin/python" -I -B "${0:A:h}/run.py" "$root" "$@"
