@@ -1,0 +1,4 @@
+interface:
+  display_name: "长文阅读"
+  short_description: "提炼文章观点和数据，核对原文、引用与适用范围"
+  default_prompt: "用 $mm-longread 核对文章的完整性，提取核心观点、关键数据和原始出处。"
